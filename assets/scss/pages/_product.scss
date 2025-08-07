@@ -5,6 +5,7 @@ display: flex;
 flex-wrap: wrap;
 margin-left: -4px;
 margin-right: -4px;
+align-items: center; 
 }
 
 
@@ -12,11 +13,14 @@ margin-right: -4px;
     color: $neutral-600;
 }
 
+
+
 .product-col {
-    width: calc(100% / 12 * 6);
     padding-right: 4px;
     padding-left: 4px;
+    width: 50%;
 }
+
 
 
 .del-price{
@@ -76,7 +80,10 @@ img{
     width: 100%;
     height: auto;
     display: block;
+    
 }
+
+
 
 .btw-row h4{
 font-weight: 700;
@@ -135,10 +142,7 @@ font-weight: 700;
 	align-items: center;
 	justify-content: center;
 	}
-  .product-row {
-    flex-direction: column;
-    align-items: center; /* 讓內容自適應高度 */
-  }
+
   @media (max-width: 576px) {
   .product-img,
   .product-content {
@@ -154,6 +158,13 @@ font-weight: 700;
 
 
 }
+
+.col-7{
+	padding-left: 12px;
+	padding-right: 12px;
+	width: calc(100% / 12 * 7);
+}
+
 
 
 
@@ -173,7 +184,7 @@ font-weight: 700;
     }
 
      img {
-     max-width: 100% !important;
+     max-width: 100%;
      height: auto;
      }
     .col-5 {
@@ -182,8 +193,8 @@ font-weight: 700;
      }
 
     .col-7 {
-    width: 100% !important;
-    max-width: 100% !important;
+    width: 100% ;
+    max-width: 100%;
   }
 }
 
@@ -192,8 +203,12 @@ font-weight: 700;
 	.d-none-like {
 	display: none;
     .bi-md-like{
-    display: none;
-        
+    display: none;   
+    }
+    .col-md-4{
+    width: calc(100% / 12 * 4);
+        padding-left: 12px;
+        padding-right: 12px;
     }
 }}
 
@@ -202,4 +217,10 @@ font-weight: 700;
   white-space: nowrap;          /* 不換行 */
   overflow: hidden;             /* 超出隱藏 */
   text-overflow: ellipsis;     /* 超出顯示 ... */
+}
+
+.img-fluid {
+    max-width: auto;
+    margin: 0 auto;
+    height: auto;
 }
